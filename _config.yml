@@ -1,0 +1,9 @@
+title: AI / Agent 技术术语表
+description: AI 与 Agent 技术术语的英文名称、中文释义、易混点与原始资料链接。
+lang: zh-CN
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
