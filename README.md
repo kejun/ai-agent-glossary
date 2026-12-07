@@ -2,10 +2,6 @@
 
 共 **407 条术语，16 个主题**。核对日期：2026 年 12 月 6 日。按主题排列，保留英文全称、常用缩写及中文释义；可用浏览器或编辑器全文搜索。
 
-选词范围参考 [Prefactor Glossary](https://prefactor.tech/glossary) 与 [Digital Applied Glossary](https://www.digitalapplied.com/blog/agentic-ai-glossary-200-essential-terms-2026)，中文定义按原始论文、官方文档和协议规范独立整理。以下为非官方中文释义；工程俗称、不同口径和版本限制在「示例／易混点」中说明。
-
-中文名称已逐项复核：优先采用常见译法，保留必要别名；项目专名和说明性译法保留英文以便核对。来源栏的「中文」链接提供中文用法依据，不代表所有名称都有统一官方译名。
-
 [在线阅读](https://kejun.github.io/ai-agent-glossary/) · [Markdown 源文件](https://github.com/kejun/ai-agent-glossary/blob/main/README.md) · [逐条译名审校记录](https://github.com/kejun/ai-agent-glossary/blob/main/docs/translation-review.md)
 
 ## 模型基础
